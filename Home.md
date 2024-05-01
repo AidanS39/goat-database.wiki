@@ -9,5 +9,5 @@
     * The final report contains an overview of the project's development among the previous phases, along with the final conclusion of this project's impact and potential future improvements that could be made.
 
 ## Project Videos
-* [Project Pitch Proposal](https://youtu.be/VCwAgy334ek)
-* < url >
+* [Project Pitch Proposal Video (Phase I)](https://youtu.be/VCwAgy334ek)
+* [User Interface and Testing Video (Phase V)](https://youtu.be/njUplcrsyog)
