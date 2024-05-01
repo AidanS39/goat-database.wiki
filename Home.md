@@ -7,5 +7,5 @@
     * description
 
 ## Project Videos
-* < url >
+* [Project Pitch Proposal](https://youtu.be/VCwAgy334ek)
 * < url >
